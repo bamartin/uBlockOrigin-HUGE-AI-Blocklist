@@ -810,7 +810,7 @@
 0.0.0.0 jeddahairport.net
 
 
-# [.pub, io, .app, etc sites]
+# [.pub, .io, .app, etc sites]
 0.0.0.0 getmerlin.in
 0.0.0.0 transpic.cn
 0.0.0.0 sticky.cool
@@ -964,6 +964,7 @@
 0.0.0.0 scpa.education
 0.0.0.0 sunoai.asia
 0.0.0.0 diffus.me
+0.0.0.0 lumo.proton.me
 
 
 # [AI Projects Hosted on Other Sites]
